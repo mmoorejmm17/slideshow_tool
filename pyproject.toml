@@ -5,10 +5,22 @@ description = "a project to iterate through different time series charts to find
 authors = [
     {name = "Matt Moore",email = "mmoore@hudsonbaycapital.com"}
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.15"
 dependencies = [
+    "pandas>=3.0.3,<4.0.0",
+    "numpy>=2.4.6,<3.0.0",
+    "matplotlib>=3.9.1,<4.0.0",
+    "ipywidgets>=8.1.5,<9.0.0",
+    "ipython>=8.26.0",
+    "jupyterlab>=4.3.5,<5.0.0",
+    "notebook>=7.3.2,<8.0.0",
+    "databricks-sql-connector>=4.2.6,<5.0.0",
+    "itables>=2.8.0,<3.0.0",
+    "bbg-utils",
 ]
 
+[tool.poetry.dependencies]
+bbg-utils = {path = "S:/Structured Credit/Matt Stuff/claude_repos/bbg_utils"}
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
