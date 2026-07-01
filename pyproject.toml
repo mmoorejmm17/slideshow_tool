@@ -1,0 +1,15 @@
+[project]
+name = "timeseries-slideshow-tool"
+version = "0.1.0"
+description = "a project to iterate through different time series charts to find trade ideas"
+authors = [
+    {name = "Matt Moore",email = "mmoore@hudsonbaycapital.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

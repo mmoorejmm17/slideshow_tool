@@ -1,0 +1,47 @@
+# Data files
+*.parquet
+*.png
+*.jpeg
+*.jpg
+*.xlsx
+*.xls
+*.csv
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.feather
+*.json.gz
+
+# Cache / generated output
+cache/
+output/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Poetry
+poetry.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
